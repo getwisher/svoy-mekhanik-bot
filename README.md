@@ -1,5 +1,10 @@
 # «Свой механик» — Telegram-бот
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![aiogram](https://img.shields.io/badge/aiogram_3-2CA5E0?logo=telegram&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-21_тест-0A9EDC?logo=pytest&logoColor=white)
+
 Бот для тех, кто не разбирается в машине. Он говорит, что и когда менять, напоминает, объясняет слова мастера и подбирает сервисы в городе под марку автомобиля. Что входит в первую версию — в [SPEC.md](SPEC.md).
 
 ## Запуск
