@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;800&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0;width:640px;height:640px;overflow:hidden}
+body{background:radial-gradient(120% 120% at 30% 20%,#2b3442 0%,#151a22 55%,#0d1016 100%);display:grid;place-items:center;font-family:Manrope,Bahnschrift,sans-serif}
+.wrap{position:relative;width:640px;height:640px}
+svg{position:absolute;inset:0}
+.pro{position:absolute;left:50%;top:445px;transform:translateX(-50%);background:#ff8a1f;color:#14171d;font-weight:800;font-size:54px;letter-spacing:6px;padding:6px 26px 8px 32px;border-radius:18px;box-shadow:0 10px 30px rgba(255,138,31,.35)}
+</style></head><body><div class="wrap">
+<svg viewBox="0 0 640 640" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f6f8"/><stop offset="1" stop-color="#aab3bf"/></linearGradient>
+  </defs>
+  <!-- gauge arc -->
+  <g transform="translate(320,290)">
+    <circle r="190" fill="none" stroke="#2c3644" stroke-width="22"/>
+    <path d="M -164 95 A 190 190 0 1 1 164 95" fill="none" stroke="#ff8a1f" stroke-width="22" stroke-linecap="round" stroke-dasharray="760 2000"/>
+    <g stroke="#5b6778" stroke-width="6" stroke-linecap="round">
+      <line x1="0" y1="-150" x2="0" y2="-128"/><line x1="106" y1="-106" x2="91" y2="-91"/><line x1="-106" y1="-106" x2="-91" y2="-91"/>
+      <line x1="150" y1="0" x2="128" y2="0"/><line x1="-150" y1="0" x2="-128" y2="0"/>
+    </g>
+    <!-- wrench -->
+    <g transform="rotate(-45)">
+<defs><mask id="slot"><rect x="-200" y="-300" width="400" height="600" fill="#fff"/>
+<rect x="-23" y="-200" width="46" height="98" rx="4" fill="#000"/></mask></defs>
+<g mask="url(#slot)">
+  <circle cy="-92" r="62" fill="url(#steel)"/>
+  <rect x="-21" y="-60" width="42" height="200" rx="21" fill="url(#steel)"/>
+</g>
+<circle cy="118" r="8" fill="#151a22"/>
+</g>
+  </g>
+</svg>
+<div class="pro">PRO</div>
+</div></body></html>
